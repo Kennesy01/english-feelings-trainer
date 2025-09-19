@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>English Feelings Trainer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>How are you today? / Как ты себя чувствуешь?</h1>
+
+<input type="text" id="answer" placeholder="Напиши по-английски: I feel happy" />
+
+<div class="buttons">
+  <button class="good" onclick="handleClick('good')">I feel good</button>
+  <button class="bad" onclick="handleClick('bad')">I feel bad</button>
+</div>
+
+<div id="response"></div>
+
+<div class="words">
+  <h3>🎯 New Words / Новые слова</h3>
+
+  <div class="word" data-word="happy">😊 happy — счастливый</div>
+  <div class="word" data-word="sad">😢 sad — грустный</div>
+  <div class="word" data-word="tired">😴 tired — уставший</div>
+  <div class="word" data-word="excited">🤩 excited — взволнованный</div>
+  <div class="word" data-word="angry">😠 angry — сердитый</div>
+  <div class="word" data-word="calm">😌 calm — спокойный</div>
+  <div class="word" data-word="nervous">😬 nervous — нервный</div>
+  <div class="word" data-word="surprised">😮 surprised — удивлённый</div>
+  <div class="word" data-word="proud">😎 proud — гордый</div>
+  <div class="word" data-word="bored">🥱 bored — скучающий</div>
+
+  <div id="progress">Прогресс: 0 / 10 слов</div>
+  <div class="bar-container"><div class="bar" id="progressBar"></div></div>
+
+  <p class="small">Нажми на слово, чтобы услышать произношение и увеличить прогресс.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
